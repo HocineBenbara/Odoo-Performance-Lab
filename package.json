@@ -1,0 +1,42 @@
+{
+  "name": "odoo-erp-performance",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node scripts/Run-Playwright.mjs",
+    "k6:smoke": "node scripts/Run-K6.mjs smoke",
+    "fixtures": "playwright test --config playwright.fixtures.config.ts",
+    "test:read": "node scripts/Run-Playwright.mjs --grep TC00[1-5]",
+    "k6:case": "node scripts/Run-K6.mjs case",
+    "k6:stress": "node scripts/Run-K6.mjs stress",
+    "k6:baseline": "node scripts/Run-K6.mjs baseline",
+    "test:list": "playwright test --list",
+    "k6:load": "node scripts/Run-K6.mjs load",
+    "k6:reports": "node scripts/Run-K6.mjs reports",
+    "k6:mixed": "node scripts/Run-K6.mjs mixed",
+    "k6:write": "node scripts/Run-K6.mjs write",
+    "report": "node scripts/Report.mjs",
+    "report:open": "node scripts/Report.mjs --open",
+    "report:public": "node scripts/Report.mjs --public",
+    "demo": "node scripts/Demo.mjs && npm run report",
+    "demo:grafana": "node scripts/Demo.mjs grafana && npm run report",
+    "report:check": "npm run report && npm run report:public && node scripts/Check-Report.mjs",
+    "k6:constant": "node scripts/Investigate.mjs constant",
+    "k6:breakpoint": "node scripts/Investigate.mjs breakpoint",
+    "k6:endurance": "node scripts/Investigate.mjs endurance",
+    "report:share": "npm run report:public && node scripts/Share.mjs"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/k6": "2.4.1",
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  }
+}

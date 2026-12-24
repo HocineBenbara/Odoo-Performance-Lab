@@ -1,0 +1,116 @@
+<!doctype html>
+<!-- odoo-qa-generated -->
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Odoo 19 · QA Performance Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f9;color:#182942;font:15px/1.55 system-ui;font-variant-numeric:tabular-nums}
+header{background:linear-gradient(110deg,#10243f,#193f58);color:white;padding:36px 0 55px}
+main,nav{width:min(1140px,92%);margin:auto}main{margin-top:-32px;padding-bottom:60px}
+button{float:right;background:transparent;border:1px solid #9de6df;color:white;border-radius:30px;padding:9px 18px;cursor:pointer}
+h1{font-size:clamp(30px,5vw,54px);letter-spacing:-.045em;margin:12px 0}small{color:#84ebd6;font-weight:700;letter-spacing:.15em}
+section,article{background:white;border:1px solid #dee5ee;border-radius:16px;padding:clamp(14px,2vw,26px);margin-bottom:18px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,218px),1fr));gap:14px}
+strong{display:block;font-size:32px}h2{margin:0 0 10px;letter-spacing:-.03em}p,article,time{color:#506078}
+time{font:12px monospace}a{color:#086494;font-weight:600}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left}
+td,th{padding:12px 9px;border-bottom:1px solid #e6ebf1}th{font-size:13px;color:#53657e;background:#f6f8fb}
+span{display:inline-block;padding:3px 9px;border-radius:6px;font:bold 12px/1.6 system-ui;background:#edf1f6;color:#506078}
+.PASS{color:#06634e;background:#d6f6ea}.FAIL{color:#a2243f;background:#ffe2ea}.SKIP{background:#fff0c8;color:#795100}
+.scroll{overflow:auto}summary{cursor:pointer;color:#086494}details{margin:10px 0}
+.bar{height:9px;background:#e8edf5;border-radius:6px;margin:5px 0 14px}i{display:block;background:#10877e;height:100%;border-radius:6px}
+video{width:100%;background:#10243f;border-radius:10px}li{margin:7px 0}
+</style>
+<header><nav><button id="toggle">English</button><small>QA / ODOO 19</small><h1>ERP Performance Lab</h1><div id="intro"></div></nav></header>
+<main></main>
+<script>
+const data={"cases":[[{"status":"PASS","date":"2026-12-24T23:06:47.684Z","ms":4100,"html":null},{"status":"PASS","date":"2026-12-24T19:57:13.674Z","ms":2234,"html":null},{"status":"PASS","date":"2026-12-24T01:14:40.205Z","ms":2672,"html":null}],[{"status":"PASS","date":"2026-12-24T23:06:53.641Z","ms":3141,"html":null},{"status":"PASS","date":"2026-12-24T19:57:16.817Z","ms":3080,"html":null},{"status":"PASS","date":"2026-12-24T01:22:33.206Z","ms":3124,"html":null}],[{"status":"PASS","date":"2026-12-24T23:06:56.790Z","ms":473,"html":null},{"status":"PASS","date":"2026-12-24T19:57:19.906Z","ms":477,"html":null},{"status":"PASS","date":"2026-12-24T01:22:36.667Z","ms":502,"html":null}],[{"status":"PASS","date":"2026-12-24T23:06:57.267Z","ms":594,"html":null},{"status":"PASS","date":"2026-12-24T19:57:20.390Z","ms":395,"html":null},{"status":"PASS","date":"2026-12-24T01:22:37.172Z","ms":501,"html":null}],[{"status":"PASS","date":"2026-12-24T23:06:57.864Z","ms":556,"html":null},{"status":"PASS","date":"2026-12-24T19:57:20.793Z","ms":326,"html":null},{"status":"PASS","date":"2026-12-24T01:22:37.675Z","ms":506,"html":null}],[{"status":"PASS","date":"2026-12-24T01:27:17.903Z","ms":565,"html":null}],[{"status":"PASS","date":"2026-12-24T17:55:55.357Z","ms":974,"html":null},{"status":"PASS","date":"2026-12-24T01:27:18.503Z","ms":693,"html":null}],[{"status":"PASS","date":"2026-12-24T01:27:19.198Z","ms":1137,"html":null}],[{"status":"PASS","date":"2026-12-24T01:27:20.338Z","ms":786,"html":null}],[{"status":"PASS","date":"2026-12-24T17:55:56.390Z","ms":952,"html":null},{"status":"PASS","date":"2026-12-24T01:27:21.135Z","ms":1149,"html":null}],[{"status":"PASS","date":"2026-12-24T01:28:06.113Z","ms":5022,"html":null}],[{"status":"PASS","date":"2026-12-24T01:36:40.261Z","ms":734,"html":null},{"status":"FAIL","date":"2026-12-24T01:31:19.831Z","ms":641,"html":null},{"status":"FAIL","date":"2026-12-24T01:28:43.447Z","ms":707,"html":null}],[{"status":"PASS","date":"2026-12-24T17:55:58.253Z","ms":617,"html":null}],[{"status":"PASS","date":"2026-12-24T17:55:58.918Z","ms":479,"html":null}],[{"status":"PASS","date":"2026-12-24T17:56:09.038Z","ms":5644,"html":null}]],"profiles":["smoke","baseline","load","stress","mixed"],"runs":[[{"status":"PASS","date":"2026-12-24T23:06:40.159Z","ms":5246.7561,"p95":522.8994,"p99":599.8960400000001,"rate":2.0965335133455127,"errors":0,"business":0,"html":null},{"status":"PASS","date":"2026-12-24T19:57:03.257Z","ms":5213.7682,"p95":420.30645,"p99":530.3878500000001,"rate":2.10979843714571,"errors":0,"business":0,"html":null},{"status":"PASS","date":"2026-12-24T02:08:10.024Z","ms":5361.4278,"p95":557.32495,"p99":587.2440300000001,"rate":2.051692274957055,"errors":0,"business":0,"html":null},{"status":"PASS","date":"2026-12-24T01:14:56.878Z","ms":5548.2969,"p95":501.42505,"p99":502.25525,"rate":1.9825903693077418,"errors":0,"business":0,"html":null}],[{"status":"PASS","date":"2026-12-24T02:08:18.758Z","ms":121479.6238,"p95":50.358019999999975,"p99":167.59924399999946,"rate":1.4734981423279647,"errors":0,"business":0,"html":null}],[{"status":"PASS","date":"2026-12-24T02:10:20.607Z","ms":180903.3644,"p95":48.12189999999998,"p99":72.39524399999998,"rate":6.019788540759721,"errors":0,"business":0,"html":null}],[{"status":"PASS","date":"2026-12-24T02:13:21.889Z","ms":181247.1214,"p95":57.271899999999995,"p99":96.04316400000019,"rate":13.335384205445372,"errors":0,"business":0,"html":null}],[{"status":"PASS","date":"2026-12-24T02:17:42.109Z","ms":24847.6814,"p95":443.97360499999996,"p99":730.9229939999859,"rate":3.7830491500104313,"errors":0,"business":0,"html":null}]],"demos":[],"share":true,"comparison":[{"workers":0,"profile":"Constant","rate":80,"pool":96,"stats":[[110.05,111.74,112.02],[930.8572,933.0444,956.88315],[998.8054759999999,1019.9856300000002,1050.5554170000003],[273,285,353],[114.75,115.04,115.48],[164.8,180.09,186.33]]},{"workers":0,"profile":"Breakpoint","rate":80,"pool":96,"stats":[[51.06,51.99,52],[141.4716799999994,267.73354000000023,316.47455],[469.29426099999995,478.86890000000045,578.9696280000005],[0,0,0],[48.14,49.3,49.37],[172.52,179.9,185.03]]},{"workers":2,"profile":"Constant","rate":80,"pool":96,"stats":[[119.99,119.99,120.01],[30.170464999999997,35.54049,93.47450499999998],[35.669813999999995,61.83752599999998,173.05930499999988],[0,0,0],[80.46,86.89,93.84],[411.38,474.51,476.64]]},{"workers":2,"profile":"Breakpoint","rate":80,"pool":96,"stats":[[54.43,63.26,74.88],[43.54595,57.320029999999974,95.27206],[199.21487199999981,229.77208600000017,270.0299900000002],[0,47,64],[47.81,51.96,62.13],[458.41,475.7,477.63]]}],"endurance":[{"status":"PASS","numbers":[320,1200.019,60,107930,89.94,39.03,234.34,0,153,153]},{"status":"FAIL","numbers":[96,1200.004,60,107768,89.81,39.27,133.54,155,0,0]}]};
+let en=false;
+const names=['Connexion et déconnexion|Login and logout','Recherche de contacts|Contact search','Recherche de commandes|Sales order search','Disponibilité des stocks|Stock availability','Pipeline CRM|CRM pipeline','Création client|Create customer','Devis à deux articles|Two-item quotation','Confirmation de vente|Confirm sales order','Commande fournisseur|Purchase order','Réception de stock|Stock receipt','Devis PDF|Quotation PDF','Export des ventes XLSX|Sales XLSX export','Mot de passe incorrect|Invalid password','Accès aux paramètres refusé|System parameters access denied','Devis UI vérifié par RPC|UI quotation verified via RPC'];
+function render(){
+ const t=s=>s.split('|')[+en]??s;
+ document.documentElement.lang=en?'en':'fr';
+ document.querySelector('button').textContent=en?'Français':'English';
+ document.querySelector('#intro').textContent=t('Dernier résultat par scénario et par profil · Horaires UTC|Latest result per scenario and profile · UTC timestamps');
+ const n=(v,d=2)=>v==null?'—':v.toLocaleString(en?'en-US':'fr-FR',{maximumFractionDigits:d});
+ const pct=v=>v==null?'—':n(v*100,3)+' %';
+ const date=r=>'<time>'+(r.date?.slice(0,19).replace('T',' ')||'—')+'</time>';
+ const status=r=>'<span class="'+r.status+'">'+r.status+'</span>';
+ const evidence=r=>[r.html&&'<a href="'+r.html+'">HTML</a>',r.video&&'<a href="'+r.video+'">WebM</a>'].filter(Boolean).join(' · ');
+ const latest=h=>h[0]||{status:'NOT RUN'};
+ const cs=data.cases.map(latest),ks=data.runs.map(latest);
+ const count=s=>cs.filter(r=>r.status===s).length;
+ const total=count('PASS')+count('FAIL');
+ const table=(heads,rows)=>'<div class="scroll"><table><thead><tr>'+heads.map(h=>'<th>'+t(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ const id=i=>'TC'+String(i+1).padStart(3,'0');
+ const profiles=data.profiles.map(s=>s[0].toUpperCase()+s.slice(1));
+ const history=(list,labels)=>list.flatMap((h,i)=>h.slice(1).map(r=>[labels[i],date(r),status(r),n(r.ms),evidence(r)]));
+ const past=[...history(data.cases,cs.map((_,i)=>id(i))),...history(data.runs,profiles)];
+ const charts=['p95','p99','rate'].map((key,j)=>{
+   const max=Math.max(0,...ks.map(r=>r[key]||0));
+   return '<article><h2>'+['P95 · ms','P99 · ms','HTTP / s'][j]+'</h2>'+ks.map((r,i)=>r[key]==null?'':profiles[i]+' · '+n(r[key])+'<div class="bar"><i style="width:'+(max?100*r[key]/max:0)+'%"></i></div>').join('')+'</article>';
+ }).join('');
+ const missing=profiles.filter((_,i)=>ks[i].status==='NOT RUN');
+ const qa=[];
+ if(count('FAIL'))qa.push(t('Analyser les échecs avant livraison.|Investigate failures before release.'));
+ if(total<cs.length)qa.push(t('Couverture incomplète. Vérifier les prérequis des cas absents ou ignorés.|Incomplete coverage. Check prerequisites for missing or skipped cases.'));
+ if(count('PASS')===cs.length)qa.push(t('Les 15 derniers résultats sont positifs. Cette synthèse peut regrouper plusieurs sessions.|All 15 latest results passed. This view may combine multiple sessions.'));
+ const recovered=cs.map((r,i)=>r.status==='PASS'&&data.cases[i].some(x=>x.status==='FAIL')?id(i):null).filter(Boolean);
+ if(recovered.length)qa.push(recovered.join(', ')+t(' a déjà échoué. Vérifier la reproductibilité avant publication.| previously failed. Check reproducibility before publication.'));
+ ks.forEach((r,i)=>{
+   if(r.status==='FAIL')qa.push(profiles[i]+t(' a échoué. Examiner les seuils par scénario et le code de sortie.| failed. Inspect per-case thresholds and exit code.'));
+   if(r.status==='PASS')qa.push(profiles[i]+t(' respecte les seuils configurés. P95 HTTP de | met configured thresholds. HTTP P95 of ')+n(r.p95)+' ms.');
+ });
+ if(missing.length)qa.push(t('Sans verdict exploitable pour |No usable verdict for ')+missing.join(', ')+t('. Ne pas conclure sur la capacité de ces profils.|. Capacity remains unverified for these profiles.'));
+ if(ks[1].status==='NOT RUN')qa.push(t('Établir une référence à 1 utilisateur avant de comparer Load et Stress.|Establish a single-user baseline before comparing Load and Stress.'));
+ const [load,stress]=ks.slice(2,4);
+ if([load,stress].every(r=>r.status==='PASS'&&r.p95>0&&r.rate>0)){
+   qa.push(t('De Load à Stress, le débit moyen passe de |From Load to Stress, average throughput changes from ')+n(load.rate)+t(' à | to ')+n(stress.rate)+t(' req/s et le P95 HTTP de | req/s and HTTP P95 from ')+n(load.p95)+t(' à | to ')+n(stress.p95)+' ms.');
+   qa.push(t('Ces moyennes couvrent les rampes de charge. Maintenir un palier prolongé et suivre CPU, mémoire et PostgreSQL avant de conclure sur la capacité durable.|These averages include load ramps. Run a longer steady stage and monitor CPU, memory and PostgreSQL before estimating sustained capacity.'));
+ }
+ document.querySelector('main').innerHTML=`
+ <div class="grid">${[[t('Réussite fonctionnelle|Functional pass rate'),total?pct(count('PASS')/total):'—'],['PASS / FAIL',count('PASS')+' / '+count('FAIL')],['SKIP / NOT RUN',count('SKIP')+' / '+count('NOT RUN')],[t('Profils k6 initiaux réussis|Initial k6 profiles passed'),ks.filter(r=>r.status==='PASS').length+' / 5']].map(([k,v])=>'<article>'+k+'<strong>'+v+'</strong></article>').join('')}</div>
+ <section><h2>Architecture</h2>Playwright · Chromium + RPC &nbsp; / &nbsp; k6 · HTTP → Odoo 19 → PostgreSQL 16<br>k6 → InfluxDB → Grafana &nbsp; · &nbsp; Docker Desktop</section>
+ <section><h2>01 &nbsp; Playwright</h2><p>${t('Réussite|Pass rate')} = PASS / (PASS + FAIL) · ${t('Durée de la dernière tentative|Last attempt duration')}</p>
+ ${table(['ID', 'Scénario|Scenario','Mode','Statut|Status','ms','UTC',data.share?'':'Local'],cs.map((r,i)=>[id(i),t(names[i]),({0:'UI',1:'UI + RPC',14:'UI + RPC'})[i]||'HTTP / RPC',status(r),n(r.ms),date(r),evidence(r)]))}</section>
+ <section><h2>02 &nbsp; Grafana k6</h2><p>${t('Latence HTTP en ms · Débit en requêtes/s · — donnée absente|HTTP latency in ms · Requests per second · — unavailable')}</p>
+ ${table(['Profil|Profile','Statut|Status','s','P95','P99','HTTP/s','Erreurs HTTP|HTTP errors','Erreurs métier|Business errors','UTC',''],ks.map((r,i)=>[profiles[i],status(r),n(r.ms==null?null:r.ms/1000),n(r.p95),n(r.p99),n(r.rate),pct(r.errors),pct(r.business),date(r),evidence(r)]))}</section>
+ <div class="grid">${charts}</div>
+ ${data.comparison.length?`<section><h2>${t('Comparaison des workers|Worker comparison')}</h2>
+ <p>${t('Médiane [min – max] de trois essais. Comparer le débit au palier constant. Les rampes couvrent des durées différentes.|Median [min – max] for three runs. Compare throughput at constant load. Ramps have different durations.')}</p>
+ ${table(['Workers','Profil|Profile','VU','HTTP/s','P95 ms','P99 ms','Départs manqués|Dropped','Odoo CPU %','Odoo MiB'],data.comparison.map(r=>[r.workers,r.profile+(r.profile==='Constant'?' '+r.rate+' it/s':''),r.pool,...r.stats.map(([lo,mid,hi])=>n(mid)+' ['+n(lo)+' – '+n(hi)+']')]))}</section>`:''}
+ ${data.endurance.length?`<section><h2>Endurance · k6</h2><p>${t('Dernier essai en premier. Objectif de zéro départ manqué. Ce profil est évalué séparément des cinq profils initiaux.|Latest run first. Zero dropped iterations required. This profile is assessed separately from the five initial profiles.')}</p>${table(['Statut|Status','VU','s','it/s','HTTP','HTTP/s','P95 ms','P99 ms','Départs manqués|Dropped','Erreurs HTTP|HTTP errors','Erreurs métier|Business errors'],data.endurance.map(r=>[status(r),...r.numbers.map(x=>n(x))]))}</section>`:''}
+ <section><h2>03 &nbsp; ${t('Avis QA|QA assessment')}</h2><ul>${qa.map(s=>'<li>'+s+'</li>').join('')}</ul>
+ ${past.length?'<details><summary>'+t('Historique|History')+'</summary>'+table(['ID','UTC','Statut|Status','ms',''],past)+'</details>':''}</section>
+ ${data.share?'':`<section><h2>04 &nbsp; ${t('Démonstrations|Demonstrations')}</h2><a href="http://127.0.0.1:3000/d/odoo-erp-k6/odoo">Grafana ↗</a>
+ ${data.demos.map(d=>date(d)+' · k6 exit '+n(d.code)+'<div class="grid">'+['k6','grafana'].map(k=>d[k]?'<div><h3>'+k+'</h3><video controls preload="metadata" src="'+d[k]+'"></video></div>':'').join('')+'</div>').join('')}</section>`}`;
+}
+document.querySelector('button').onclick=()=>{en=!en;render()};
+render();
+</script>
+<script>
+const clips=[["odoo-qa-endurance.mp4","Présentation · 2 min","Overview · 2 min"],["TC001.webm","TC001 · Connexion et déconnexion","TC001 · Login and logout"],["TC002.webm","TC002 · Recherche de contacts","TC002 · Contact search"],["TC015.webm","TC015 · Création de devis","TC015 · Create a quotation"],["k6.webm","k6 · Charge en lecture","k6 · Read workload"],["grafana.webm","Grafana · Latences et débit","Grafana · Latency and throughput"]];
+const sources=clips.map(([file])=>{
+  const raw=document.getElementById(file);
+  if(!raw)return 'video/'+file;
+  const bytes=Uint8Array.from(atob(raw.textContent),c=>c.charCodeAt(0));
+  return URL.createObjectURL(new Blob([bytes],{type:'video/'+file.split('.').pop()}));
+});
+function showClips(){
+  const block=document.createElement('section');
+  block.innerHTML='<h2>04 &nbsp; '+(en?'Video demonstrations':'Démonstrations vidéo')+'</h2><p>'+(en?'All business data shown here is fictional and used for testing.':'Les données métier présentées sont fictives et servent aux tests.')+'</p>';
+  const grid=document.createElement('div');
+  grid.className='grid';
+  grid.style.gridTemplateColumns='repeat(auto-fit,minmax(min(100%,450px),1fr))';
+  clips.forEach((clip,i)=>{
+    const card=document.createElement('div');
+    const title=document.createElement('h3');
+    title.textContent=clip[en?2:1];
+    const video=document.createElement('video');
+    video.controls=true;video.playsInline=true;video.preload='metadata';video.src=sources[i];
+    video.setAttribute('aria-label',title.textContent);
+    card.append(title,video);grid.append(card);
+  });
+  block.append(grid);document.querySelector('main').append(block);
+}
+document.querySelector('button').addEventListener('click',showClips);
+showClips();
+</script></html>
